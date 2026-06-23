@@ -1,0 +1,9 @@
+# No pip-installable dependencies.
+#
+# This project runs on the Python standard library plus John Zelle's
+# graphics.py, which is not on PyPI. Download it manually and place it
+# alongside Pixelart.py:
+#
+#   curl -O https://mcsp.wartburg.edu/zelle/python/graphics.py
+#
+# See the README for full setup instructions.
